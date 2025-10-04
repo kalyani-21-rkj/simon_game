@@ -1,0 +1,78 @@
+body {
+    text-align: center;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+h1, h2 {
+    margin: 10px;
+    font-size: 1.5rem;
+}
+
+.btn {
+    height: 200px;
+    width: 200px;
+    border-radius: 20%;
+    border: 10px solid black;
+    margin: 1rem;
+    transition: 0.2s ease;
+}
+
+.btn-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;  /* allows wrapping on small screens */
+}
+
+.yellow {
+    background-color: #f99b45;
+}
+.red {
+    background-color: #d95980;
+}
+.green {
+    background-color: #63aac0;
+}
+.purple {
+    background-color: #819ff9;
+}
+
+.flash {
+    background-color: white !important;
+}
+.userflash {
+    background-color: green !important;
+}
+
+/* 📱 Responsive styles for phones */
+@media (max-width: 768px) {
+    .btn {
+        height: 120px;
+        width: 120px;
+        margin: 0.5rem;
+    }
+
+    h1 {
+        font-size: 1.2rem;
+    }
+
+    h2 {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .btn {
+        height: 90px;
+        width: 90px;
+        margin: 0.4rem;
+    }
+
+    h1 {
+        font-size: 1rem;
+    }
+
+    h2 {
+        font-size: 0.9rem;
+    }
+}
